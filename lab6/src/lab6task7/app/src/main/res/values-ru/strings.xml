@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Угадай число</string>
+    <string name="check">Проверить</string>
+    <string name="enter_number">Введите число от 1 до 100</string>
+    <string name="error_invalid">Введите корректное число</string>
+    <string name="error_range">Введите число от 1 до 100</string>
+    <string name="success">Вы угадали число</string>
+    <string name="hint_less">Ваше число меньше</string>
+    <string name="hint_higher">Ваше число больше</string>
+    <string name="title">Угадай число</string>
+    <string name="new_game">Новая игра</string>
+    <string name="attempts">Попыток</string>
+    <string name="congratulations">Победа</string>
+    <string name="success_dialog">Вы угадали число! Хотите сыграть ещё раз?</string>
+    <string name="close">Закрыть</string>
+    <string name="game_over">Игра закончилась</string>
+    <string name="game_over_title">Поражение</string>
+    <string name="lose_dialog">Вы исчерпали все 10 попыток. Загаданное число было другое. Попробовать снова?</string>
+</resources>

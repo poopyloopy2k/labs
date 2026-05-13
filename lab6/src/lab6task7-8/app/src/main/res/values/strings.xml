@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name" translatable="false">Last FM</string>
+    <string name="find_save">Find and save TOP-10</string>
+    <string name="artist_name">Artist name (for example, Cher)</string>
+    <string name="find_artist">Find artist Last FM</string>
+    <string name="saved_tracks">Saved tracks</string>
+    <string name="empty_file">The file is empty. There are no saved records</string>
+    <string name="artist">Artist</string>
+    <string name="track">Track</string>
+    <string name="listenings">Listenings</string>
+    <string name="listeners">Listeners</string>
+    <string name="view_saved">View saved recordings</string>
+</resources>

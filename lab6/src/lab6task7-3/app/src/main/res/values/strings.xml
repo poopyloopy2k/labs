@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Guess The Number</string>
+    <string name="check">Check</string>
+    <string name="enter_number">Enter number from 1 to 100</string>
+    <string name="error_invalid">Enter correct number</string>
+    <string name="error_range">Enter number from 1 to 100</string>
+    <string name="success">You guessed the number</string>
+    <string name="hint_less">Your number is less</string>
+    <string name="hint_higher">Your number is higher</string>
+    <string name="title">Guess The Number</string>
+    <string name="new_game">New game</string>
+    <string name="attempts">Attempts</string>
+    <string name="congratulations">You won!</string>
+    <string name="success_dialog">You guessed the number! Want to play again?</string>
+    <string name="close">Close</string>
+    <string name="game_over">Game over</string>
+    <string name="game_over_title">Game Over</string>
+    <string name="lose_dialog">You\'ve exhausted all 10 attempts. The number you were trying to guess was different. Try again?</string>
+</resources>

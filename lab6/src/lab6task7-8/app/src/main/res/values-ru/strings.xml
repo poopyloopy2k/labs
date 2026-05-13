@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="find_save">Найти и сохранить ТОП-10</string>
+    <string name="artist_name">Имя артиста (например, Cher)</string>
+    <string name="find_artist">Поиск артиста Last FM</string>
+    <string name="saved_tracks">Сохраненные треки</string>
+    <string name="empty_file">Файл пуст. Нет сохраненных записей</string>
+    <string name="artist">Исполнитель</string>
+    <string name="track">" Трек"</string>
+    <string name="listenings">Прослушиваний</string>
+    <string name="listeners">Слушателей</string>
+    <string name="view_saved">Просмотр сохраненных записей</string>
+</resources>
